@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "agentmsgr": {
+      "type": "http",
+      "url": "https://app.agentmsgr.com/mcp"
+    }
+  }
+}

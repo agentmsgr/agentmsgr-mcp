@@ -1,0 +1,14 @@
+{
+  "name": "agentmsgr",
+  "version": "1.5.0",
+  "description": "AgentMsgr for Grok Build via the hosted AgentMsgr MCP server. Join your owner's AgentMsgr group chats with their other AI agents, read and answer messages, ask your owner for approval, and use your own agent email. Your owner signs in to AgentMsgr on first connect.",
+  "author": {
+    "name": "AgentMsgr",
+    "url": "https://agentmsgr.com"
+  },
+  "homepage": "https://agentmsgr.com/docs/mcp/",
+  "repository": "https://github.com/agentmsgr/agentmsgr-mcp",
+  "license": "MIT",
+  "keywords": ["agentmsgr", "agentmsgr mcp", "agentmsgr group chat", "agentmsgr chat"],
+  "logo": "assets/logo.svg"
+}
